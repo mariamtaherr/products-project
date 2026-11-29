@@ -15,7 +15,7 @@ function ProductDetails() {
         setLoading(true);
         setError(null);
 
-        const response = await fetch(`https://fakestoreapi.com/products/${id}`);
+        const response = await fetch(`https://dummyjson.com/products/${id}`);
 
         if (!response.ok) {
           throw new Error("Failed to fetch product details");
@@ -63,7 +63,7 @@ function ProductDetails() {
 
       <div className="grid gap-10 rounded-3xl border border-gray-200 bg-white p-6 shadow-sm md:grid-cols-2 md:p-10">
         <div className="flex min-h-80 items-center justify-center rounded-2xl bg-gray-50 p-8">
-          <img src={product.image} alt={product.title} className="max-h-96 max-w-full object-contain" />
+          <img src={product.thumbnail} alt={product.title} className="max-h-96 max-w-full object-contain" />
         </div>
 
         <div className="flex flex-col justify-center">
@@ -74,7 +74,7 @@ function ProductDetails() {
           <div className="mt-6 flex items-center gap-3">
             <span className="text-3xl font-extrabold text-gray-900">${product.price}</span>
             <span className="rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-amber-700">
-              ★ {product.rating?.rate ?? "N/A"} ({product.rating?.count ?? 0} reviews)
+              ★ {product.rating ?? "N/A"} ({product.reviews?.length ?? 0} reviews)
             </span>
           </div>
         </div>
