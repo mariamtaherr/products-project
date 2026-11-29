@@ -41,7 +41,7 @@ function ProductDetails() {
     return (
       <div className="py-16 text-center">
         <p className="font-semibold text-red-600">{error}</p>
-        <button onClick={() => navigate(-1)} className="mt-5 rounded-lg bg-indigo-600 px-5 py-2 text-white">
+        <button onClick={() => navigate(-1)} className="mt-5 rounded-lg bg-pink-600 px-5 py-2 text-white">
           Go Back
         </button>
       </div>
@@ -67,7 +67,7 @@ function ProductDetails() {
         </div>
 
         <div className="flex flex-col justify-center">
-          <p className="text-sm font-bold uppercase tracking-wider text-indigo-600">{product.category}</p>
+          <p className="text-sm font-bold uppercase tracking-wider text-pink-600">{product.category}</p>
           <h1 className="mt-3 text-3xl font-extrabold leading-tight text-gray-900">{product.title}</h1>
           <p className="mt-5 leading-7 text-gray-600">{product.description}</p>
 
