@@ -2,10 +2,10 @@ import { Link } from "react-router";
 
 function ProductCard({ product }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+    <article className="flex flex-col overflow-hidden rounded-2xl border border-pink-100 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
       <Link
         to={`/products/${product.id}`}
-        className="flex h-52 items-center justify-center rounded-xl bg-gray-50 p-5"
+        className="flex h-52 items-center justify-center rounded-xl bg-pink-50 p-5"
       >
         <img
           src={product.thumbnail}
@@ -15,7 +15,7 @@ function ProductCard({ product }) {
       </Link>
 
       <div className="flex flex-1 flex-col pt-4">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-indigo-600">
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-pink-600">
           {product.category}
         </p>
 
@@ -30,7 +30,7 @@ function ProductCard({ product }) {
 
           <Link
             to={`/products/${product.id}`}
-            className="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white transition hover:bg-indigo-700"
+            className="rounded-lg bg-pink-600 px-3 py-2 text-sm font-semibold text-white transition hover:bg-pink-700"
           >
             Details
           </Link>
