@@ -59,7 +59,7 @@ function Products() {
     <section>
       <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-indigo-600">Our collection</p>
+          <p className="text-sm font-bold uppercase tracking-wider text-pink-600">Our collection</p>
           <h1 className="mt-2 text-3xl font-extrabold text-gray-900">Products</h1>
           <p className="mt-2 text-gray-500">
             Showing {filteredProducts.length} of {products.length} products
@@ -74,7 +74,7 @@ function Products() {
             id="category"
             value={selectedCategory}
             onChange={handleCategoryChange}
-            className="min-w-56 rounded-xl border border-gray-300 bg-white px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"
+            className="min-w-56 rounded-xl border border-gray-300 bg-white px-4 py-3 text-sm outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-100"
           >
             <option value="">All categories</option>
             {categories.map((category) => (
