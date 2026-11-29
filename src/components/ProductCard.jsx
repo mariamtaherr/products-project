@@ -8,7 +8,7 @@ function ProductCard({ product }) {
         className="flex h-52 items-center justify-center rounded-xl bg-gray-50 p-5"
       >
         <img
-          src={product.image}
+          src={product.thumbnail}
           alt={product.title}
           className="h-full max-w-full object-contain"
         />
